@@ -21,6 +21,8 @@ A solução segue uma arquitetura **Cliente-Servidor em 4 camadas**, integrada a
 3. **Camada de Negócio / Aplicação (Servidor — Controller e Model):** Autenticação, catálogo e gestão de estoque, carrinho/frete/pagamentos e relatórios gerenciais e vendas.
 4. **Camada de Dados e Serviços Externos:** Banco de dados relacional (`SQL`) e gateways externos (API PIX, cálculo de CEP e envio de e-mail/notificações).
 
+![Arquitetura BlueOrange Sport](11-arquitetura-sistema.png)
+
 ## Protótipos e links
 
 - **Diagrama de arquitetura no Figma:** https://www.figma.com/design/bp6tu97DK9pdCNPNnr0PEu/Sem-t%C3%ADtulo?node-id=0-1&t=GRjcHczONeIo1CTm-1
